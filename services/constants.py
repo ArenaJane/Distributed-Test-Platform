@@ -1,0 +1,5 @@
+RUNNING = 'running'
+FINISHED = 'finished'
+FAILED = 'failed'
+WAITING = 'waiting'
+TEST_FAILED = 'test_failed'

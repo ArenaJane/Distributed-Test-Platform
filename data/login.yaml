@@ -1,0 +1,6 @@
+- name: 未登录访问run
+  request:
+    method: POST
+    url: /run
+  validate:
+    - eq: ['msg', 'Token is missing']
